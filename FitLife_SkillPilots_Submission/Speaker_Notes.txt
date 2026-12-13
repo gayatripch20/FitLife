@@ -1,0 +1,25 @@
+FITLIFE PROJECT PRESENTATION — SPEAKER NOTES
+
+Slide 1 — Introduction
+Introduce FitLife as a fitness onboarding application. Explain that the presentation covers the user problem, proposed solution, onboarding flow, interface concepts, interactions and validation plan.
+
+Slide 2 — Problem and solution
+Explain that new users may not know how to begin. FitLife divides setup into focused steps and produces a summary from the user's choices.
+
+Slide 3 — User research
+These are research themes and design assumptions, not measured findings. If you conduct interviews or usability tests, replace or supplement them with real participant observations.
+
+Slide 4 — Flow
+Walk through Welcome, Fitness Goal, Fitness Level, Workout Schedule, Personal Details and Completed. Explain Back and Continue navigation.
+
+Slide 5 — UI concepts
+The phone panels are illustrative layouts based on the FitLife flow. If available, insert screenshots captured from your running application to demonstrate the actual final UI.
+
+Slide 6 — Interactions
+Demonstrate selection states, navigation, progress updates, validation and the completion summary. Show an interaction GIF if you have recorded one.
+
+Slide 7 — Usability testing
+Describe the suggested test tasks. Do not report results until actual users have completed the tasks. Record participant count, issues and changes made.
+
+Slide 8 — Conclusion
+Summarize the guided setup experience and describe next steps such as accessibility checks, responsive testing and usability validation.
